@@ -24,7 +24,13 @@
 
             for(int i = numRomano.Length - 1; i >= 0; i--)
             {
+                char caracter = numRomano[i];
 
+                if(!MapaRomanos.ContainsKey(caracter))
+                {
+                    Console.WriteLine("El numero romano ingresado no es valido.");
+                    return;
+                }
             }
 
 
