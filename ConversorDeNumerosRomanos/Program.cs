@@ -16,7 +16,16 @@
         static void Main(string[] args)
         {
             Console.WriteLine("Ingrese el numero romano  que desea convertir: ");
-            
+            string numRomano = Console.ReadLine().ToUpper();
+
+            int resultado = 0;
+
+            int valorAnterior = 0;
+
+
+
+
+
         }
     }
 }
