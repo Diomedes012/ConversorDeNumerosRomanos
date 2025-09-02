@@ -31,9 +31,22 @@
                     Console.WriteLine("El numero romano ingresado no es valido.");
                     return;
                 }
+
+                int valorActual = MapaRomanos[caracter];
+
+                if(valorActual < valorAnterior)
+                {
+                    resultado -= valorActual;
+                }
+                else
+                {
+                    resultado += valorActual;
+                }
+
+                valorAnterior = valorActual;
             }
 
-
+            Console.WriteLine($"El numero romano {numRomano} es igual a {resultado}");
 
         }
     }
