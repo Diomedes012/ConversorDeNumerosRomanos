@@ -22,7 +22,10 @@
 
             int valorAnterior = 0;
 
+            for(int i = numRomano.Length - 1; i >= 0; i--)
+            {
 
+            }
 
 
 
